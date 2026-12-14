@@ -25,6 +25,10 @@ HTML5, CSS3, Vanilla JavaScript и JSON. Без фреймворков, npm-па
 - docs/metric.md — определение основной метрики и план её расчёта.
 - assets/ — ресурсы проекта.
 
+## Сайт
+
+Живая версия: https://nurissbil.github.io/Hackathon/
+
 ## Запуск
 
 1. В VS Code выбери **File → Open Folder...** и открой `C:\Users\Asus\Desktop\VS code projects\qadam`.
