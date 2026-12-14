@@ -1,0 +1,405 @@
+{
+  "opportunities": [
+    {
+      "id": "tumo-astana-2026",
+      "title": {
+        "kk": "TUMO Astana — цифрлық технологиялар орталығы",
+        "ru": "TUMO Astana — центр цифровых технологий"
+      },
+      "description": {
+        "kk": "12–18 жастағы жасөспірімдерге арналған бағдарламалау, робототехника, ойын жасау, дизайн және цифрлық шығармашылық бағыттары бар тегін офлайн бағдарлама.",
+        "ru": "Бесплатная офлайн-программа для подростков 12–18 лет: программирование, робототехника, разработка игр, дизайн и цифровое творчество."
+      },
+      "organization": "TUMO Astana / Alem.ai Foundation",
+      "city": "Astana",
+      "format": "offline",
+      "category": "it",
+      "interests": [
+        "programming",
+        "engineering",
+        "design"
+      ],
+      "targetAudience": {
+        "kk": "12–18 жастағы жасөспірімдер",
+        "ru": "Подростки 12–18 лет"
+      },
+      "requirements": {
+        "kk": "Жасы 12–18 аралығында болуы керек. Сабақтар Астанада офлайн өтеді.",
+        "ru": "Возраст 12–18 лет. Занятия проходят очно в Астане."
+      },
+      "cost": "free",
+      "costDetails": {
+        "kk": "Тегін",
+        "ru": "Бесплатно"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://astana.tumo.kz/contact/",
+      "sourceUrl": "https://astana.tumo.kz/enroll-now/",
+      "lastVerifiedAt": "2026-12-13",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Astana"
+      ],
+      "ageRange": {
+        "min": 12,
+        "max": 18
+      },
+      "country": "Kazakhstan",
+      "region": "Astana city",
+      "registrationUrl": "https://astanahub.com/account/service/tumo_astana/request/482/create/"
+    },
+    {
+      "id": "tumo-box-aqmola-2026",
+      "title": {
+        "kk": "TUMO Box — Ақмола облысындағы алаңдар",
+        "ru": "TUMO Box — площадки в Акмолинской области"
+      },
+      "description": {
+        "kk": "12–18 жастағы жасөспірімдерге арналған тегін цифрлық және креативті білім. Жарияланған алаңдар: Ақкөл, Қоянды және Ақмол.",
+        "ru": "Бесплатное цифровое и креативное обучение для подростков 12–18 лет. Заявленные площадки: Акколь, Коянды и Акмол."
+      },
+      "organization": "TUMO Astana / Alem.ai Foundation",
+      "city": "Akmola region",
+      "format": "offline",
+      "category": "education",
+      "interests": [
+        "programming",
+        "ai",
+        "design"
+      ],
+      "targetAudience": {
+        "kk": "12–18 жастағы жасөспірімдер",
+        "ru": "Подростки 12–18 лет"
+      },
+      "requirements": {
+        "kk": "Қабылдау өтінімі ресми TUMO Astana сайтында беріледі; елді мекен мен кестені таңда. Қабылдау мақұлдаудан кейін рәсімделеді.",
+        "ru": "Заявка подаётся на официальном сайте TUMO Astana; выбери населённый пункт и расписание. Зачисление оформляется после одобрения."
+      },
+      "cost": "free",
+      "costDetails": {
+        "kk": "Тегін",
+        "ru": "Бесплатно"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://astana.tumo.kz/contact/",
+      "sourceUrl": "https://www.gov.kz/org/aqmola-digital/press/news/details/1343693?lang=ru",
+      "lastVerifiedAt": "2026-12-13",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Akkol",
+        "Koyandy",
+        "Akmol"
+      ],
+      "ageRange": {
+        "min": 12,
+        "max": 18
+      },
+      "country": "Kazakhstan",
+      "region": "Akmola region",
+      "registrationUrl": "https://astanahub.com/account/service/tumo_astana/request/482/create/"
+    },
+    {
+      "id": "qazcoders-online",
+      "title": {
+        "kk": "QazCoders — IT және жасанды интеллект негіздері",
+        "ru": "QazCoders — основы IT и искусственного интеллекта"
+      },
+      "description": {
+        "kk": "Қазақстан тұрғындарына арналған онлайн бағдарлама: IT дағдылары мен жасанды интеллект негіздерін меңгеру. Astana Hub оны тегін бағдарлама ретінде сипаттайды.",
+        "ru": "Онлайн-программа для жителей Казахстана по базовым IT-навыкам и искусственному интеллекту. Astana Hub описывает её как бесплатную."
+      },
+      "organization": "Astana Hub",
+      "city": "Kazakhstan",
+      "format": "online",
+      "category": "it",
+      "interests": [
+        "programming",
+        "ai"
+      ],
+      "targetAudience": {
+        "kk": "Қазақстан тұрғындары; жас шектеуі жарияланбаған",
+        "ru": "Жители Казахстана; возрастное ограничение не указано"
+      },
+      "requirements": {
+        "kk": "Astana Hub-та тіркелу талап етілуі мүмкін. Жас шектеуі мен ағымдағы топ шарттарын ұйымдастырушыдан нақтыла.",
+        "ru": "Может потребоваться аккаунт Astana Hub. Возрастные ограничения и условия текущего потока уточни у организатора."
+      },
+      "cost": "free",
+      "costDetails": {
+        "kk": "Astana Hub дерегінде тегін деп көрсетілген",
+        "ru": "На странице Astana Hub указано: бесплатно"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://astanahub.com/ru/service/?category=educational_courses",
+      "lastVerifiedAt": "2026-12-13",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "ai-chatgpt-basics",
+      "title": {
+        "kk": "Жасанды интеллект негіздері: ChatGPT",
+        "ru": "Основы искусственного интеллекта: ChatGPT"
+      },
+      "description": {
+        "kk": "ChatGPT құралын қолдануға арналған онлайн курс: екі бөлім және 45 бейнесабақ. Astana Hub платформасы мен қосымшасын пайдаланушыларға қолжетімді.",
+        "ru": "Онлайн-курс по работе с ChatGPT: два блока и 45 видеоуроков. Доступен пользователям платформы и приложения Astana Hub."
+      },
+      "organization": "Astana Hub / Skillbox",
+      "city": "Kazakhstan",
+      "format": "online",
+      "category": "education",
+      "interests": [
+        "ai"
+      ],
+      "targetAudience": {
+        "kk": "Astana Hub платформасының пайдаланушылары; жас шектеуі көрсетілмеген",
+        "ru": "Пользователи платформы Astana Hub; возрастное ограничение не указано"
+      },
+      "requirements": {
+        "kk": "Astana Hub платформасында аккаунт қажет болуы мүмкін. Курстың қолжетімділігін тіркелген соң нақтыла.",
+        "ru": "Может потребоваться аккаунт Astana Hub. Проверь доступность курса после входа на платформу."
+      },
+      "cost": "free",
+      "costDetails": {
+        "kk": "Astana Hub платформасы/қосымшасының пайдаланушыларына тегін",
+        "ru": "Бесплатно для пользователей платформы/приложения Astana Hub"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://astanahub.com/ru/service/?category=educational_courses&status=requests_accepting",
+      "lastVerifiedAt": "2026-12-13",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "ru",
+        "kk"
+      ],
+      "isTestData": false,
+      "goals": [
+        "learn"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "freelance-school",
+      "title": {
+        "kk": "Freelance School — фриланс негіздері",
+        "ru": "Freelance School — основы фриланса"
+      },
+      "description": {
+        "kk": "Онлайн курста мамандық бағытын таңдауды, профиль жасауды, тапсырыс берушімен жұмыс істеуді және фриланс алаңдарында тапсырыс іздеуді үйренуге болады.",
+        "ru": "Онлайн-курс о выборе специализации, оформлении профиля, работе с заказчиками и поиске проектов на фриланс-платформах."
+      },
+      "organization": "Astana Hub",
+      "city": "Kazakhstan",
+      "format": "online",
+      "category": "career",
+      "interests": [
+        "business",
+        "career"
+      ],
+      "targetAudience": {
+        "kk": "Фрилансты бастағысы келетіндер және тәжірибелі мамандар",
+        "ru": "Начинающие и опытные фрилансеры"
+      },
+      "requirements": {
+        "kk": "Жас шектеуі көрсетілмеген. Тіркелу мен курсқа қолжетімділік шарттарын ұйымдастырушыдан тексер.",
+        "ru": "Возрастные требования не указаны. Условия записи и доступа проверь у организатора."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Бағасы ашық деректе көрсетілмеген",
+        "ru": "Стоимость в открытой информации не указана"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://astanahub.com/ru/l/Freelanceschool",
+      "lastVerifiedAt": "2026-12-13",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "ru",
+        "kk"
+      ],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "country": "Kazakhstan",
+      "region": "Nationwide",
+      "registrationUrl": "https://edu.astanahub.com/courses/3dcbfff1-1a89-4c9b-a2c3-c58c0425ac6d"
+    },
+    {
+      "id": "tomorrow-school-kokshetau-2026",
+      "title": {
+        "kk": "Tomorrow School — Көкшетаудағы бағдарламалау мектебі",
+        "ru": "Tomorrow School — школа программирования в Кокшетау"
+      },
+      "description": {
+        "kk": "18 жастан бастап қатысушыларға арналған тегін офлайн бағдарлама: peer-to-peer оқу, жасанды интеллект және бағдарламалау. 2026 жылғы Көкшетау кампусына қабылдау 12 желтоқсанда аяқталған.",
+        "ru": "Бесплатная офлайн-программа для участников от 18 лет: peer-to-peer обучение, искусственный интеллект и программирование. Набор в кампус Кокшетау на 2026 год завершился 12 декабря."
+      },
+      "organization": "Tomorrow School / Alem.ai Foundation",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "it",
+      "interests": [
+        "programming",
+        "ai"
+      ],
+      "targetAudience": {
+        "kk": "18 жастан бастап",
+        "ru": "От 18 лет"
+      },
+      "requirements": {
+        "kk": "Осы қабылдау легінің өтінім мерзімі аяқталды. Келесі легін ресми сайттан бақыла.",
+        "ru": "Срок подачи на этот набор истёк. Следующий поток проверяй на официальном сайте."
+      },
+      "cost": "free",
+      "costDetails": {
+        "kk": "Тегін",
+        "ru": "Бесплатно"
+      },
+      "deadline": "2026-12-12",
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://tomorrow-school.ai/region/",
+      "lastVerifiedAt": "2026-12-13",
+      "verificationStatus": "expired",
+      "applicationStatus": "closed",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": {
+        "min": 18,
+        "max": null
+      },
+      "country": "Kazakhstan",
+      "region": "Akmola region"
+    },
+    {
+      "id": "akbota-2026",
+      "title": {
+        "kk": "«Ақбота» интеллектуалдық марафоны",
+        "ru": "Интеллектуальный марафон «Акбота»"
+      },
+      "description": {
+        "kk": "1–10 сынып оқушыларына арналған республикалық жаратылыстану-математика олимпиадасы. 2026 жылғы тіркелу 19 қарашада аяқталды, жарыс 20–25 қарашада өтті.",
+        "ru": "Республиканская естественно-математическая олимпиада для школьников 1–10 классов. Регистрация на цикл 2026 года завершилась 19 ноября, соревнование прошло 20–25 ноября."
+      },
+      "organization": "Республикалық ғылыми-практикалық «Дарын» орталығы",
+      "city": "Kazakhstan",
+      "format": "online",
+      "category": "competition",
+      "interests": [
+        "mathematics",
+        "science",
+        "competitions"
+      ],
+      "targetAudience": {
+        "kk": "Қазақстан мектептерінің 1–10 сынып оқушылары",
+        "ru": "Школьники 1–10 классов организаций образования Казахстана"
+      },
+      "requirements": {
+        "kk": "2026 жылғы қатысу мерзімі өтті; келесі циклдің кестесін «Дарын» сайтынан қара.",
+        "ru": "Срок участия в цикле 2026 года прошёл; расписание следующего цикла смотри на сайте «Дарын»."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "2026 жылғы осы цикл үшін төлем туралы мәлімет көрсетілмеген",
+        "ru": "Стоимость участия в этом цикле 2026 года не указана"
+      },
+      "deadline": "2026-11-19",
+      "startDate": "2026-11-20",
+      "contactUrl": "https://games.daryn.kz/",
+      "sourceUrl": "https://daryn.kz/ru/akbota-ru/",
+      "lastVerifiedAt": "2026-12-13",
+      "verificationStatus": "expired",
+      "applicationStatus": "closed",
+      "languages": [
+        "ru",
+        "kk"
+      ],
+      "isTestData": false,
+      "goals": [
+        "olympiad",
+        "contest"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    }
+  ]
+}

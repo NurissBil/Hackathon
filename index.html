@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f2">
+  <meta name="description" content="QADAM - әр адамға арналған даму мүмкіндіктерінің каталогы.">
+  <title>QADAM - Твой следующий шаг начинается рядом</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%231c6b52'/%3E%3Cpath d='M12 28V12h10a7 7 0 0 1 0 14h-4' fill='none' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css?v=6">
+  <script src="js/translations.js?v=8" defer></script>
+  <script src="js/recommender.js?v=6" defer></script>
+  <script src="js/app.js?v=9" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Негізгі мазмұнға өту</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="QADAM - басты бет"><span class="brand-mark">Q</span><span>QADAM</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-i18n-aria="menuLabel"><span class="menu-lines" aria-hidden="true"></span><span class="sr-only" data-i18n="menuLabel">Мәзірді ашу</span></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Негізгі навигация">
+        <a href="#home" data-i18n="navHome">Басты бет</a><a href="#catalog" data-i18n="navCatalog">Мүмкіндіктер</a><a href="#recommendations" data-i18n="navRecommendations">Саған сай</a><a href="#how" data-i18n="navHow">Қалай жұмыс істейді</a>
+        <div class="mobile-nav-controls"><div class="lang-switch" role="group" data-i18n-aria="languageSelect" aria-label="Тілді таңдау"><button type="button" data-lang="kk" aria-pressed="true">KZ</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Қараңғы тақырыпты қосу" title="Қараңғы тақырыпты қосу"><span aria-hidden="true">☾</span></button><a class="button button-small button-primary" href="#catalog" data-i18n="navCta">Мүмкіндіктерді табу</a></div>
+      </nav>
+      <div class="desktop-controls"><div class="lang-switch" role="group" data-i18n-aria="languageSelect" aria-label="Тілді таңдау"><button type="button" data-lang="kk" aria-pressed="true">KZ</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div><button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Қараңғы тақырыпты қосу" title="Қараңғы тақырыпты қосу"><span aria-hidden="true">☾</span></button><a class="button button-small button-primary" href="#catalog" data-i18n="navCta">Мүмкіндіктерді табу</a></div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero section" id="home"><div class="container hero-grid"><div class="hero-copy"><span class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">Баршаға арналған</span></span><h1 data-i18n-html="heroTitle">Твой следующий шаг <span>начинается рядом.</span></h1><p class="hero-lead" data-i18n="heroBody">QADAM помогает находить возможности для развития в своём городе и онлайн - чтобы важные сроки и интересные события не проходили мимо.</p><div class="hero-actions"><a class="button button-primary" href="#catalog"><span data-i18n="heroPrimary">Найти возможности</span><span aria-hidden="true">↗</span></a><a class="button button-quiet" href="#how"><span data-i18n="heroSecondary">Как это работает</span><span class="play-icon" aria-hidden="true">▷</span></a></div><div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span data-i18n="heroNote">Один понятный путь к новым возможностям</span></div></div><div class="hero-art" aria-label="Иллюстрация пути к новым возможностям"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-sun"></div><div class="art-path"></div><div class="art-card card-top"><span class="art-card-icon">↗</span><span data-i18n="artCardTop">Новый интерес</span></div><div class="art-card card-bottom"><span class="status-dot"></span><span data-i18n="artCardBottom">Следующий шаг - здесь</span></div><div class="art-label">Q.</div><div class="art-caption" data-i18n="artCaption">Өзіңе сай жолды тап</div></div></div></section>
+    <section class="benefits section" aria-labelledby="benefits-title"><div class="container"><div class="section-heading compact-heading"><span class="eyebrow" data-i18n="benefitEyebrow">НЕГЕ QADAM</span><h2 id="benefits-title" data-i18n="benefitTitle">Больше ясности. Больше движения.</h2></div><div class="benefit-grid"><article class="benefit"><span class="benefit-icon icon-stack" aria-hidden="true"><i></i><i></i><i></i></span><h3 data-i18n="benefit1Title">Всё в одном месте</h3><p data-i18n="benefit1Body">Образование, кружки и события собраны в одном понятном каталоге.</p></article><article class="benefit"><span class="benefit-icon icon-clock" aria-hidden="true">◷</span><h3 data-i18n="benefit2Title">Условия и сроки</h3><p data-i18n="benefit2Body">Важные детали помогут быстро понять, подходит ли тебе возможность.</p></article><article class="benefit"><span class="benefit-icon icon-spark" aria-hidden="true">✳</span><h3 data-i18n="benefit3Title">По твоим интересам</h3><p data-i18n="benefit3Body">В будущем рекомендации помогут сузить поиск до того, что важно именно тебе.</p></article></div></div></section>
+    <section class="catalog section" id="catalog" aria-labelledby="catalog-title"><div class="container"><div class="catalog-heading"><div class="section-heading"><span class="eyebrow" data-i18n="catalogEyebrow">КАТАЛОГ ВОЗМОЖНОСТЕЙ</span><h2 id="catalog-title" data-i18n="catalogTitle">Возможности для твоего развития</h2><p data-i18n="catalogBody">Ищи возможности в своём городе и онлайн. Актуальность предложений проверяй у организатора.</p></div><span class="catalog-count" id="catalog-count" data-i18n="catalogCount">Мүмкіндіктер</span></div><div class="catalog-tools" data-i18n-aria="catalogToolsLabel" aria-label="Каталогты іздеу және сүзу">
+  <label class="search-field"><span data-i18n="searchLabel">Іздеу</span><input id="opportunity-search" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Атауы, ұйымдастырушысы немесе сипаттамасы" autocomplete="off"></label>
+  <div class="filter-grid">
+    <label><span data-i18n="filterCategory">Санат</span><select id="filter-category"><option value="all" data-i18n="filterAny">Барлығы</option><option value="it" data-i18n="catIT">IT және бағдарламалау</option><option value="education" data-i18n="catEducation">Білім беру</option><option value="career" data-i18n="catCareer">Мансап</option><option value="competition" data-i18n="catCompetition">Олимпиада және байқау</option></select></label>
+    <label><span data-i18n="filterFormat">Формат</span><select id="filter-format"><option value="all" data-i18n="filterAny">Барлығы</option><option value="online" data-i18n="formatOnline">Онлайн</option><option value="offline" data-i18n="formatOffline">Офлайн</option><option value="hybrid" data-i18n="formatHybrid">Аралас</option></select></label>
+    <label><span data-i18n="filterCost">Құны</span><select id="filter-cost"><option value="all" data-i18n="filterAny">Барлығы</option><option value="free" data-i18n="costFree">Тегін</option><option value="paid" data-i18n="costPaid">Ақылы</option><option value="unknown" data-i18n="costUnknown">Белгісіз</option></select></label>
+    <label><span data-i18n="filterCity">Қала/аймақ</span><select id="filter-city"><option value="all" data-i18n="filterAny">Барлығы</option></select></label>
+    <label><span data-i18n="filterDeadline">Дедлайн</span><select id="filter-deadline"><option value="all" data-i18n="filterAny">Барлығы</option><option value="upcoming" data-i18n="deadlineUpcoming">Алда</option><option value="expired" data-i18n="deadlinePassed">Өтіп кетті</option><option value="unknown" data-i18n="deadlineUnknown">Көрсетілмеген</option></select></label>
+    <label><span data-i18n="sortLabel">Сұрыптау</span><select id="sort-opportunities"><option value="available" data-i18n="sortAvailable">Алдымен қолжетімді</option><option value="deadline" data-i18n="sortDeadline">Жақын дедлайн</option><option value="name" data-i18n="sortName">Атауы</option></select></label>
+  </div>
+  <button class="button button-quiet filter-reset" id="reset-filters" type="button" data-i18n="resetFilters">Сүзгілерді тазарту</button>
+</div><div id="opportunities" class="opportunity-grid" aria-live="polite" aria-busy="true"><div class="loading-state"><span class="loader" aria-hidden="true"></span><p data-i18n="loading">Загружаем каталог…</p></div></div><p id="catalog-status" class="sr-only" role="status" aria-live="polite"></p></div></section>
+    <section class="recommendations section" id="recommendations" aria-labelledby="recommendations-title">
+      <div class="container">
+        <div class="section-heading recommendations-heading">
+          <span class="eyebrow" data-i18n="recommendEyebrow">ЖЕКЕ ҰСЫНЫСТАР</span>
+          <h2 id="recommendations-title" tabindex="-1" data-i18n="recommendTitle">Саған лайық мүмкіндіктерді таңдайық</h2>
+          <p data-i18n="recommendIntro">Бірнеше сұраққа жауап бер. Жауаптарың осы құрылғыда ғана сақталады.</p>
+        </div>
+        <div id="quiz-view">
+          <div class="quiz-progress-wrap">
+            <div class="quiz-progress-heading"><span id="quiz-progress-label" data-i18n="quizProgress">Сұрақ</span><span id="quiz-progress-value">1 / 6</span></div>
+            <progress id="quiz-progress" max="6" value="1" aria-labelledby="quiz-progress-label">1 / 6</progress>
+          </div>
+          <form id="preferences-form" novalidate>
+            <div id="quiz-step" aria-live="polite"></div>
+            <p id="quiz-error" class="quiz-error" role="alert" hidden></p>
+            <div class="quiz-actions">
+              <button id="quiz-back" class="button button-quiet" type="button" data-i18n="quizBack">Артқа</button>
+              <button id="quiz-skip" class="button button-quiet" type="button" data-i18n="quizSkip">Өткізу</button>
+              <button id="quiz-next" class="button button-primary" type="button" data-i18n="quizNext">Келесі</button>
+              <button id="quiz-submit" class="button button-primary" type="submit" data-i18n="quizSubmit" hidden>Ұсыныстарды көрсету</button>
+            </div>
+          </form>
+          <p id="preference-status" class="preference-status" role="status" aria-live="polite"></p>
+          <p class="privacy-note" data-i18n="privacyNote">Атыңды немесе байланыс мәліметтерін сұрамаймыз. Жауаптар сыртқа жіберілмейді.</p>
+        </div>
+        <div id="recommendation-results" hidden>
+          <h3 class="results-title" data-i18n="recommendResultsTitle">Сенің ұсыныстарың</h3>
+          <p id="recommendation-count" class="recommendation-count" aria-live="polite"></p>
+          <p id="recommendation-summary" class="recommendation-summary"></p>
+          <div id="verified-recommendations" class="opportunity-grid recommendation-grid" data-i18n-aria="recommendListLabel" aria-label="Ұсыныстар"></div>
+          <div id="review-group" hidden>
+            <h3 class="review-title" data-i18n="reviewGroupTitle">Қосымша тексеруді қажет ететіндер</h3>
+            <p class="review-description" data-i18n="reviewGroupBody">Бұл нұсқалардың шарттарын ұйымдастырушыдан тексер.</p>
+            <div id="review-recommendations" class="opportunity-grid recommendation-grid"></div>
+          </div>
+          <div class="recommendation-actions">
+            <button id="edit-preferences" class="button button-primary" type="button" data-i18n="editPreferences">Жауаптарды өзгерту</button>
+            <button id="reset-preferences" class="button button-quiet" type="button" data-i18n="resetPreferences">Анкетаны тазарту</button>
+            <a class="button button-quiet" href="#catalog" data-i18n="backToCatalog">Каталогқа өту</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="how section" id="how" aria-labelledby="how-title"><div class="container how-grid"><div class="section-heading how-intro"><span class="eyebrow" data-i18n="howEyebrow">ТВОЙ МАРШРУТ</span><h2 id="how-title" data-i18n="howTitle">Маленький шаг может многое изменить.</h2><p data-i18n="howBody">QADAM задуман как простой маршрут от интереса к действию.</p></div><div class="steps"><article class="step"><span class="step-number">01</span><div><h3 data-i18n="step1Title">Расскажи, что интересно</h3><p data-i18n="step1Body">Отметь направления и цели, которые тебе близки.</p></div><span class="step-symbol" aria-hidden="true">◎</span></article><article class="step"><span class="step-number">02</span><div><h3 data-i18n="step2Title">Изучи подходящие варианты</h3><p data-i18n="step2Body">Сравни формат, условия, стоимость и сроки.</p></div><span class="step-symbol" aria-hidden="true">⌕</span></article><article class="step"><span class="step-number">03</span><div><h3 data-i18n="step3Title">Выбери свой следующий шаг</h3><p data-i18n="step3Body">Открой источник и уточни детали у организатора.</p></div><span class="step-symbol" aria-hidden="true">↗</span></article><p class="steps-note" data-i18n="stepsNote">Анкета интересов и персональные рекомендации появятся на следующих этапах.</p></div></div></section>
+    <section class="closing section"><div class="container closing-inner"><span class="closing-mark" aria-hidden="true">Q</span><div><span class="eyebrow" data-i18n="closingEyebrow">КЕЛЕСІ ҚАДАМ - СЕНІҢ ҚОЛЫҢДА</span><h2 data-i18n="closingTitle">Возможность ближе, чем кажется.</h2><p data-i18n="closingBody">Начни с любопытства. Остальное - шаг за шагом.</p></div><a class="button button-light" href="#catalog"><span data-i18n="closingCta">Смотреть каталог</span><span aria-hidden="true">↗</span></a></div></section>
+  </main>
+<dialog class="opportunity-dialog" id="opportunity-dialog" aria-labelledby="dialog-title"><div class="dialog-shell"><button class="dialog-close" type="button" aria-label="Жабу" data-i18n-aria="closeDetails">×</button><div id="dialog-content"></div></div></dialog>  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">Q</span><span>QADAM</span></a><p data-i18n="footerDescription">Понятный путь к возможностям для каждого.</p><a class="footer-top" href="#home"><span data-i18n="toTop">Наверх</span><span aria-hidden="true">↑</span></a></div><div class="container footer-bottom"><span>© <span id="year"></span> QADAM</span><span data-i18n="footerDisclaimer">Информация может меняться - проверяй актуальность у организатора.</span></div></footer>
+</body>
+</html>
+
+
+
+
