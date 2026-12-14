@@ -1,65 +1,6 @@
 {
   "opportunities": [
     {
-      "id": "tumo-astana-2026",
-      "title": {
-        "kk": "TUMO Astana — цифрлық технологиялар орталығы",
-        "ru": "TUMO Astana — центр цифровых технологий"
-      },
-      "description": {
-        "kk": "12–18 жастағы жасөспірімдерге арналған бағдарламалау, робототехника, ойын жасау, дизайн және цифрлық шығармашылық бағыттары бар тегін офлайн бағдарлама.",
-        "ru": "Бесплатная офлайн-программа для подростков 12–18 лет: программирование, робототехника, разработка игр, дизайн и цифровое творчество."
-      },
-      "organization": "TUMO Astana / Alem.ai Foundation",
-      "city": "Astana",
-      "format": "offline",
-      "category": "it",
-      "interests": [
-        "programming",
-        "engineering",
-        "design"
-      ],
-      "targetAudience": {
-        "kk": "12–18 жастағы жасөспірімдер",
-        "ru": "Подростки 12–18 лет"
-      },
-      "requirements": {
-        "kk": "Жасы 12–18 аралығында болуы керек. Сабақтар Астанада офлайн өтеді.",
-        "ru": "Возраст 12–18 лет. Занятия проходят очно в Астане."
-      },
-      "cost": "free",
-      "costDetails": {
-        "kk": "Тегін",
-        "ru": "Бесплатно"
-      },
-      "deadline": null,
-      "startDate": null,
-      "contactUrl": "https://astana.tumo.kz/contact/",
-      "sourceUrl": "https://astana.tumo.kz/enroll-now/",
-      "lastVerifiedAt": "2026-12-13",
-      "verificationStatus": "verified",
-      "applicationStatus": "accepting",
-      "languages": [],
-      "isTestData": false,
-      "goals": [
-        "learn"
-      ],
-      "durationDays": null,
-      "experienceLevels": null,
-      "priceAmountKzt": null,
-      "availabilityRegions": [],
-      "participationLocations": [
-        "Astana"
-      ],
-      "ageRange": {
-        "min": 12,
-        "max": 18
-      },
-      "country": "Kazakhstan",
-      "region": "Astana city",
-      "registrationUrl": "https://astanahub.com/account/service/tumo_astana/request/482/create/"
-    },
-    {
       "id": "tumo-box-aqmola-2026",
       "title": {
         "kk": "TUMO Box — Ақмола облысындағы алаңдар",
@@ -1171,6 +1112,518 @@
       "ageRange": null,
       "country": "Kazakhstan",
       "region": "Nationwide"
+    },
+    {
+      "id": "kokshetau-dyussh",
+      "title": {
+        "kk": "Көкшетау қаласының балалар-жасөспірімдер спорт мектебі",
+        "ru": "Детско-юношеская спортивная школа Кокшетау"
+      },
+      "description": {
+        "kk": "eGov анықтамалығында волейбол, ушу, шахмат, джиу-джитсу және басқа спорт түрлері көрсетілген. Нақты секция мен қабылдау бар-жоғын мектептен сұра.",
+        "ru": "В справочнике eGov перечислены волейбол, ушу, шахматы, джиу-джитсу и другие виды спорта. Уточни в школе, какие секции сейчас работают и есть ли набор."
+      },
+      "organization": "КГУ «Детско-юношеская спортивная школа» отдела физической культуры и спорта г. Кокшетау",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "sports",
+      "interests": [
+        "sports",
+        "health",
+        "career"
+      ],
+      "targetAudience": {
+        "kk": "Балалар мен жасөспірімдер; нақты жас шегін мектептен сұра",
+        "ru": "Дети и подростки; уточни возрастные группы в школе"
+      },
+      "requirements": {
+        "kk": "eGov тізімінде спорт түрлері мен байланыс деректері бар. Қазіргі қабылдау, жас тобы және жаттығу кестесін ұйымдастырушыдан анықта.",
+        "ru": "В списке eGov указаны виды спорта и контакты. Текущий набор, возрастную группу и расписание уточни у организатора."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Көрсетілмеген — мектептен сұра",
+        "ru": "Не указана — уточни в школе"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://egov.kz/cms/ru/government-services/for_citizen/pass73-4_mks",
+      "sourceUrl": "https://egov.kz/cms/ru/government-services/for_citizen/pass73-4_mks",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "needs_review",
+      "applicationStatus": "unknown",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Akmola region"
+    },
+    {
+      "id": "akmola-sdyussh-sport",
+      "title": {
+        "kk": "Ақмола облысының мамандандырылған спорт мектептері",
+        "ru": "Специализированные спортивные школы Акмолинской области"
+      },
+      "description": {
+        "kk": "eGov анықтамалығы Көкшетаудағы мектептер үшін шаңғы жарысы, биатлон, бокс, ауыр атлетика, триатлон, велоспорт, дзюдо және басқа бағыттарды атайды. Қай бағытқа қабылдау барын тікелей сұра.",
+        "ru": "В справочнике eGov для школ Кокшетау указаны лыжные гонки, биатлон, бокс, тяжёлая атлетика, триатлон, велоспорт, дзюдо и другие направления. Спроси напрямую, куда сейчас принимают."
+      },
+      "organization": "Управление физической культуры и спорта Акмолинской области",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "sports",
+      "interests": [
+        "sports",
+        "health",
+        "engineering"
+      ],
+      "targetAudience": {
+        "kk": "Балалар мен жасөспірімдер; жас және іріктеу талаптарын ұйымдастырушыдан нақтыла",
+        "ru": "Дети и подростки; возраст и отбор уточни у организатора"
+      },
+      "requirements": {
+        "kk": "eGov бетіндегі мектеп байланыстары арқылы спорт түрін, іріктеу шарттарын, кесте мен қабылдауды анықта.",
+        "ru": "По контактам школ на странице eGov уточни вид спорта, отбор, расписание и текущий набор."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Көрсетілмеген — ұйымдастырушыдан сұра",
+        "ru": "Не указана — уточни у организатора"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://egov.kz/cms/ru/government-services/for_citizen/pass73-4_mks",
+      "sourceUrl": "https://egov.kz/cms/ru/government-services/for_citizen/pass73-4_mks",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "needs_review",
+      "applicationStatus": "unknown",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Akmola region"
+    },
+    {
+      "id": "okzhetpes-football-school",
+      "title": {
+        "kk": "«Оқжетпес» балалар-жасөспірімдер футбол мектебі",
+        "ru": "Детско-юношеская футбольная школа «Окжетпес»"
+      },
+      "description": {
+        "kk": "Көкшетаудағы балалар-жасөспірімдер футбол мектебі. Байланыс деректері eGov анықтамалығында жарияланған; қазіргі қабылдау мен жас топтарын нақтыла.",
+        "ru": "Детско-юношеская футбольная школа в Кокшетау. Контакты опубликованы в справочнике eGov; уточни текущий набор и возрастные группы."
+      },
+      "organization": "ДЮФШ «Окжетпес» управления физической культуры и спорта Акмолинской области",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "sports",
+      "interests": [
+        "sports",
+        "health",
+        "teamwork"
+      ],
+      "targetAudience": {
+        "kk": "Балалар мен жасөспірімдер; жас тобын сұра",
+        "ru": "Дети и подростки; уточни возрастную группу"
+      },
+      "requirements": {
+        "kk": "Қабылдау, жаттығу кестесі мен талаптарын ресми анықтамалықтағы байланыс арқылы нақтыла.",
+        "ru": "Уточни набор, расписание тренировок и требования по контактам из официального справочника."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Көрсетілмеген — ұйымдастырушыдан сұра",
+        "ru": "Не указана — уточни у организатора"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://egov.kz/cms/ru/government-services/for_citizen/pass73-4_mks",
+      "sourceUrl": "https://egov.kz/cms/ru/government-services/for_citizen/pass73-4_mks",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "needs_review",
+      "applicationStatus": "unknown",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Akmola region"
+    },
+    {
+      "id": "aulet-creative-center",
+      "title": {
+        "kk": "«Әулет» мектептен тыс жұмыс орталығы",
+        "ru": "Центр внешкольной работы «Әулет»"
+      },
+      "description": {
+        "kk": "Мектептен тыс жұмыс орталығы Көкшетаудағы балаларға арналған қосымша даму орны ретінде мемлекеттік анықтамалықта берілген. Қазір қандай үйірмелерге қабылдайтынын және жас шегін орталықтан сұра.",
+        "ru": "Центр внешкольной работы указан в государственном справочнике как учреждение дополнительного развития детей в Кокшетау. Узнай в центре, какие кружки сейчас работают и кого принимают."
+      },
+      "organization": "ГККП «Центр внешкольной работы «Әулет» при отделе образования города Кокшетау",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "arts",
+      "interests": [
+        "culture",
+        "crafts",
+        "design",
+        "languages"
+      ],
+      "targetAudience": {
+        "kk": "Көкшетау оқушылары; үйірмелер мен жас топтарын нақтылау керек",
+        "ru": "Школьники Кокшетау; кружки и возрастные группы нужно уточнить"
+      },
+      "requirements": {
+        "kk": "Мемлекеттік анықтамалықта байланыс деректері көрсетілген. Қазіргі үйірмелер, ақысы, сабақ тілі және қабылдауды орталықтан анықта.",
+        "ru": "В государственном справочнике есть контакты. Текущие кружки, стоимость, язык занятий и набор уточни у центра."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Көрсетілмеген — орталықтан сұра",
+        "ru": "Не указана — уточни в центре"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://www.gov.kz/article/717?lang=ru",
+      "sourceUrl": "https://www.gov.kz/article/717?lang=ru",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "needs_review",
+      "applicationStatus": "unknown",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Akmola region"
+    },
+    {
+      "id": "akmola-daryny-center",
+      "title": {
+        "kk": "«Ақмола дарыны» дарынды балалар орталығы",
+        "ru": "Центр «Ақмола дарыны» для одарённых детей"
+      },
+      "description": {
+        "kk": "Ақмола облысының дарынды балалары мен талантты жастарын қолдау орталығы. Олимпиадалар, байқаулар мен бағдарламаларға қатысты ағымдағы мүмкіндіктерді орталықтан сұра.",
+        "ru": "Областной центр поддержки одарённых детей и талантливой молодёжи. Спроси в центре о текущих олимпиадах, конкурсах и программах."
+      },
+      "organization": "КГУ «Ақмола дарыны» при управлении образования Акмолинской области",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "competition",
+      "interests": [
+        "competitions",
+        "science",
+        "mathematics",
+        "languages"
+      ],
+      "targetAudience": {
+        "kk": "Ақмола облысының оқушылары мен талантты жастары; талаптарды нақтыла",
+        "ru": "Школьники и талантливая молодёжь Акмолинской области; уточни критерии"
+      },
+      "requirements": {
+        "kk": "Қатысу мүмкіндігі, іріктеу, жас және мерзім талаптарын орталықтан анықта.",
+        "ru": "Уточни в центре доступные программы, отбор, возраст и сроки."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Көрсетілмеген — орталықтан сұра",
+        "ru": "Не указана — уточни в центре"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://www.gov.kz/article/717?lang=ru",
+      "sourceUrl": "https://www.gov.kz/article/717?lang=ru",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "needs_review",
+      "applicationStatus": "unknown",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "contest",
+        "olympiad"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Akmola region"
+    },
+    {
+      "id": "kokshetau-art-school",
+      "title": {
+        "kk": "Көкшетау балалар көркемсурет мектебі",
+        "ru": "Детская художественная школа Кокшетау"
+      },
+      "description": {
+        "kk": "Мемлекеттік анықтамалықта Көкшетаудағы балалар көркемсурет мектебі және байланыс деректері бар. Қазір қандай топтар жұмыс істейтінін, қабылдау мен жас талаптарын мектептен нақтыла.",
+        "ru": "В государственном справочнике указана детская художественная школа Кокшетау и её контакты. Уточни в школе, какие группы сейчас работают, как поступить и какие есть возрастные требования."
+      },
+      "organization": "ГККП «Детская художественная школа» отдела образования города Кокшетау",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "arts",
+      "interests": [
+        "culture",
+        "crafts",
+        "design"
+      ],
+      "targetAudience": {
+        "kk": "Балалар мен жасөспірімдер; нақты жас тобын сұра",
+        "ru": "Дети и подростки; уточни возрастные группы"
+      },
+      "requirements": {
+        "kk": "Қабылдау, сабақ кестесі, тіл мен жас талаптарын мектептен сұра.",
+        "ru": "Уточни в школе набор, расписание, язык занятий и возрастные требования."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Көрсетілмеген — мектептен сұра",
+        "ru": "Не указана — уточни в школе"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://www.gov.kz/article/717?lang=ru",
+      "sourceUrl": "https://www.gov.kz/article/717?lang=ru",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "needs_review",
+      "applicationStatus": "unknown",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Akmola region"
+    },
+    {
+      "id": "kokshetau-music-school",
+      "title": {
+        "kk": "Көкшетау балалар музыка мектебі",
+        "ru": "Детская музыкальная школа Кокшетау"
+      },
+      "description": {
+        "kk": "Мемлекеттік анықтамалықта қалалық балалар музыка мектебі мен байланыс деректері көрсетілген. Қандай аспаптар мен сабақтарға қабылдау барын мектептен анықта.",
+        "ru": "В государственном справочнике указана городская детская музыкальная школа и её контакты. Спроси в школе, на какие инструменты и занятия сейчас принимают."
+      },
+      "organization": "ГККП «Детская музыкальная школа» отдела образования города Кокшетау",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "arts",
+      "interests": [
+        "culture",
+        "music",
+        "crafts"
+      ],
+      "targetAudience": {
+        "kk": "Балалар мен жасөспірімдер; жас топтарын нақтыла",
+        "ru": "Дети и подростки; уточни возрастные группы"
+      },
+      "requirements": {
+        "kk": "Қабылдау, аспаптар, іріктеу, сабақ тілі мен құнын мектептен сұра.",
+        "ru": "Уточни в школе набор, инструменты, отбор, язык занятий и стоимость."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Көрсетілмеген — мектептен сұра",
+        "ru": "Не указана — уточни в школе"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://www.gov.kz/article/717?lang=ru",
+      "sourceUrl": "https://www.gov.kz/article/717?lang=ru",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "needs_review",
+      "applicationStatus": "unknown",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Akmola region"
+    },
+    {
+      "id": "kokshetau-technical-creativity",
+      "title": {
+        "kk": "Көкшетау техникалық шығармашылық орталығы",
+        "ru": "Центр технического творчества Кокшетау"
+      },
+      "description": {
+        "kk": "Көкшетаудағы балаларға арналған техникалық шығармашылық орталығы мемлекеттік анықтамалықта көрсетілген. Қазір қандай үйірмелер барын және қабылдау ашық па — орталықтан сұра.",
+        "ru": "Центр технического творчества для детей в Кокшетау указан в государственном справочнике. Узнай, какие кружки сейчас работают и открыт ли набор."
+      },
+      "organization": "ГККП «Центр технического творчества города Кокшетау»",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "education",
+      "interests": [
+        "engineering",
+        "science",
+        "design",
+        "crafts"
+      ],
+      "targetAudience": {
+        "kk": "Оқушылар; жас топтарын және талаптарды орталықтан нақтыла",
+        "ru": "Школьники; уточни возраст и требования в центре"
+      },
+      "requirements": {
+        "kk": "Қазіргі үйірмелер, қабылдау, жас шегі мен құнын байланыс арқылы анықта.",
+        "ru": "Уточни по контактам центра текущие кружки, набор, возрастные ограничения и стоимость."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Көрсетілмеген — орталықтан сұра",
+        "ru": "Не указана — уточни в центре"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://www.gov.kz/article/717?lang=ru",
+      "sourceUrl": "https://www.gov.kz/article/717?lang=ru",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "needs_review",
+      "applicationStatus": "unknown",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Akmola region"
+    },
+    {
+      "id": "bolashaq-saraiy",
+      "title": {
+        "kk": "Bolashaq saraiy",
+        "ru": "Bolashaq saraiy — центр дополнительного развития"
+      },
+      "description": {
+        "kk": "Көкшетаудағы балалар мен жастарға арналған қосымша білім беру орталығы мемлекеттік анықтамалықта және bolashaqsaraiy.kz сайтында көрсетілген. Ағымдағы үйірмелер мен бос орындарды орталықтан нақтыла.",
+        "ru": "Центр дополнительного образования для детей и молодёжи Кокшетау указан в государственном справочнике и на bolashaqsaraiy.kz. Уточни в центре текущие кружки и свободные места."
+      },
+      "organization": "ГКП «Bolashaq saraiy»",
+      "city": "Kokshetau",
+      "format": "offline",
+      "category": "education",
+      "interests": [
+        "culture",
+        "sports",
+        "science",
+        "engineering",
+        "languages",
+        "business"
+      ],
+      "targetAudience": {
+        "kk": "Балалар мен жастар; нақты бағдарламалар мен жас топтарын орталықтан сұра",
+        "ru": "Дети и молодёжь; уточни в центре программы и возрастные группы"
+      },
+      "requirements": {
+        "kk": "Ағымдағы бағдарламалар, қабылдау, тіл, жас және ақы туралы орталықтан сұра.",
+        "ru": "Уточни в центре действующие программы, набор, язык, возраст и стоимость."
+      },
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Көрсетілмеген — орталықтан сұра",
+        "ru": "Не указана — уточни в центре"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": "https://www.gov.kz/article/717?lang=ru",
+      "sourceUrl": "https://www.gov.kz/article/717?lang=ru",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "needs_review",
+      "applicationStatus": "unknown",
+      "languages": [],
+      "isTestData": false,
+      "goals": [
+        "learn",
+        "career_trial",
+        "project"
+      ],
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [],
+      "participationLocations": [
+        "Kokshetau"
+      ],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Akmola region"
     }
   ]
 }

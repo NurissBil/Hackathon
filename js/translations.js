@@ -75,3 +75,10 @@ Object.assign(window.QADAM_TRANSLATIONS.ru,{
   messageTitle:'Подготовить сообщение организатору',messagePrivacy:'Сообщение редактируется только на этой странице: QADAM его не сохраняет и не отправляет. Не добавляй личные данные.',messageTemplate:'Здравствуйте! Меня заинтересовала возможность «{title}». Подскажите, пожалуйста, требования к участникам, порядок регистрации и сроки?',copyMessage:'Скопировать сообщение',copySuccess:'Сообщение скопировано. Оно не отправлено.',copyError:'Не удалось скопировать автоматически. Текст выделен — нажми Ctrl+C или используй контекстное меню.',sourceOfficial:'Официальный источник информации',actionClearConfirm:'Очистить сохранённые на этом устройстве отметки действий?'
 });
 
+Object.assign(window.QADAM_TRANSLATIONS.kk, {
+  catSports:'Спорт',catArts:'Шығармашылық',interestCulture:'Мәдениет және өнер',interestCrafts:'Қолөнер',interestMusic:'Музыка',interestSports:'Спорт және қозғалыс',interestHealth:'Денсаулық және белсенді өмір',interestTeamwork:'Командалық ойындар'
+});
+Object.assign(window.QADAM_TRANSLATIONS.ru, {
+  catSports:'Спорт',catArts:'Творчество',interestCulture:'Культура и искусство',interestCrafts:'Рукоделие и ремёсла',interestMusic:'Музыка',interestSports:'Спорт и движение',interestHealth:'Здоровье и активный образ жизни',interestTeamwork:'Командные игры'
+});
+

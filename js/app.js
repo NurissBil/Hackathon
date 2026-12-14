@@ -42,7 +42,7 @@
   let storageAvailable = true;
 
   const steps = [
-    { field:'interests', type:'checkbox', title:'questionInterests', hint:'questionOptional', options:[['programming','interestProgramming'],['ai','interestAI'],['mathematics','interestMath'],['physics','interestPhysics'],['engineering','interestEngineering'],['science','interestScience'],['competitions','interestCompetitions'],['design','interestDesign'],['languages','interestLanguages'],['business','interestBusiness'],['leadership','interestLeadership'],['volunteering','interestVolunteering'],['career','interestCareer']]},
+    { field:'interests', type:'checkbox', title:'questionInterests', hint:'questionOptional', options:[['programming','interestProgramming'],['ai','interestAI'],['mathematics','interestMath'],['physics','interestPhysics'],['engineering','interestEngineering'],['science','interestScience'],['competitions','interestCompetitions'],['design','interestDesign'],['culture','interestCulture'],['crafts','interestCrafts'],['music','interestMusic'],['sports','interestSports'],['health','interestHealth'],['languages','interestLanguages'],['business','interestBusiness'],['leadership','interestLeadership'],['teamwork','interestTeamwork'],['volunteering','interestVolunteering'],['career','interestCareer']]},
     { field:'goals', type:'checkbox', title:'questionGoals', hint:'questionOptional', options:[['learn','goalLearn'],['olympiad','goalOlympiad'],['contest','goalContest'],['project','goalProject'],['mentor','goalMentor'],['certificate','goalCertificate'],['program_or_grant','goalProgram'],['career_trial','goalCareerTrial'],['internship','goalInternship'],['leadership','goalLeadership']]},
     { field:'format', type:'radio', title:'questionFormat', hint:'questionFormatHint', options:[['online','formatOnlineChoice'],['offline','formatOfflineChoice'],['hybrid','formatHybridChoice'],['any','formatAnyChoice']]},
     { field:'budget', type:'radio', title:'questionBudget', hint:'questionBudgetHint', options:[['free','budgetFreeChoice'],['affordable','budgetAffordableChoice'],['any','budgetAnyChoice']]},
@@ -116,7 +116,7 @@
     if (dialog.open && activeOpportunity) showDetails(activeOpportunity);
   }
   function categoryLabel(category) {
-    const keys = {it:'catIT',education:'catEducation',career:'catCareer',competition:'catCompetition',science:'catScience',volunteering:'catVolunteering'};
+    const keys = {it:'catIT',education:'catEducation',career:'catCareer',competition:'catCompetition',science:'catScience',volunteering:'catVolunteering',sports:'catSports',arts:'catArts'};
     return keys[category] ? t(keys[category]) : (category || t('unknownValue'));
   }
   function cityLabel(city) {
@@ -578,7 +578,7 @@
 
   async function loadCatalog() {
     try {
-      const response = await fetch(new URL('data/opportunities.json?v=8',document.baseURI));
+      const response = await fetch(new URL('data/opportunities.json?v=9',document.baseURI));
       if (!response.ok) throw new Error('HTTP ' + response.status);
       const data = await response.json();
       if (!data || !Array.isArray(data.opportunities)) throw new Error('Invalid catalog format');
