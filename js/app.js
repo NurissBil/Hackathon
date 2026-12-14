@@ -243,7 +243,7 @@
     appendDetail(list,t('registrationLabel'),registrationLabel(item));
     appendDetail(list,t('verificationLabel'),verificationLabel(item.verificationStatus));
     appendDetail(list,t('verifiedAtLabel'),item.lastVerifiedAt ? formatDate(item.lastVerifiedAt) : t('unknownValue'));
-    appendDetail(list,t('languagesLabel'),Array.isArray(item.languages) ? item.languages.map((code) => t(code === 'kk' ? 'languageKk' : 'languageRu')).join(', ') : '');
+    appendDetail(list,t('languagesLabel'),Array.isArray(item.languages) ? item.languages.map((code) => t(({kk:'languageKk',ru:'languageRu',en:'languageEn'}[code] || 'unknownValue'))).join(', ') : '');
     const sourceText = safeExternalLink(item.sourceUrl,t('sourceLabel') + ' ↗','source-link');
     const note = make('p','editorial-note',t('editorialNote'));
     const actions = make('div','dialog-actions');
@@ -578,7 +578,7 @@
 
   async function loadCatalog() {
     try {
-      const response = await fetch(new URL('data/opportunities.json?v=7',document.baseURI));
+      const response = await fetch(new URL('data/opportunities.json?v=8',document.baseURI));
       if (!response.ok) throw new Error('HTTP ' + response.status);
       const data = await response.json();
       if (!data || !Array.isArray(data.opportunities)) throw new Error('Invalid catalog format');

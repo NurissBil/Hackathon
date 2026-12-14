@@ -400,6 +400,777 @@
       "participationLocations": [],
       "country": "Kazakhstan",
       "region": "Nationwide"
+    },
+    {
+      "id": "skills-enbek-online-catalog",
+      "title": {
+        "kk": "Skills Enbek — онлайн курстар каталогы",
+        "ru": "Skills Enbek — каталог онлайн-курсов"
+      },
+      "description": {
+        "kk": "Қазақстанның Электрондық еңбек биржасындағы оқу платформасы: кәсіби дағдылар, қаржы сауаттылығы және басқа бағыттар бойынша тегін әрі ақылы курстар. Ұзақтығы курсқа қарай 1–72 сағат; сәтті тесттен кейін сертификат беріледі.",
+        "ru": "Платформа обучения на Электронной бирже труда Казахстана: курсы по профессиональным навыкам, финансовой грамотности и другим темам. В каталоге есть бесплатные и платные курсы; длительность зависит от курса. После итогового теста с результатом от 70% выдают сертификат."
+      },
+      "organization": "Министерство труда и социальной защиты населения Республики Казахстан / Enbek",
+      "category": "career",
+      "interests": [
+        "career",
+        "business"
+      ],
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "targetAudience": {
+        "kk": "Қазақстанда білім алғысы келетін пайдаланушылар",
+        "ru": "Пользователи, которые хотят учиться в Казахстане"
+      },
+      "requirements": {
+        "kk": "Enbek платформасында тіркелу қажет болуы мүмкін. Каталогта тегін және ақылы курстар бар; нақты шарттарды әр курстың бетінен тексер.",
+        "ru": "Может потребоваться регистрация на Enbek. В каталоге есть бесплатные и платные курсы; условия конкретного курса проверь на его странице."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "unknown",
+      "costDetails": {
+        "kk": "Каталогта тегін де, ақылы да курстар бар; курсқа қарай өзгереді.",
+        "ru": "В каталоге есть бесплатные и платные курсы; зависит от выбранного курса."
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://skills.enbek.kz/",
+      "registrationUrl": "https://skills.enbek.kz/",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "openu-java-intro",
+      "title": {
+        "kk": "Java тілінде компьютерлік ғылымдарға кіріспе",
+        "ru": "Введение в компьютерные науки на языке Java"
+      },
+      "description": {
+        "kk": "OpenU платформасындағы орыс тіліндегі тегін курс: Java бағдарламалау негіздері, шарттар, циклдер және массивтер. 20 қысқа бейнедәріс.",
+        "ru": "Бесплатный курс на OpenU на русском языке: основы программирования на Java, условия, циклы и массивы. В программе — 20 коротких видеоуроков."
+      },
+      "organization": "Открытый университет Казахстана / Арман Сулейменов",
+      "category": "it",
+      "interests": [
+        "programming"
+      ],
+      "goals": [
+        "learn"
+      ],
+      "targetAudience": {
+        "kk": "Бағдарламалауды жаңадан бастаушылар",
+        "ru": "Начинающие в программировании"
+      },
+      "requirements": {
+        "kk": "Арнайы дайындық қажет емес; тапсырмаларға ағылшын тілін Pre-Intermediate деңгейінде білу керек. Орыс тіліндегі курс.",
+        "ru": "Специальная подготовка не нужна; для выполнения заданий требуется английский на уровне Pre-Intermediate. Курс на русском языке."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "OpenU сайтында тегін",
+        "ru": "Бесплатно на OpenU"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://openu.kz/ru/courses/vvedenie-v-kompbyuternye-nauki-na-yazyke-java",
+      "registrationUrl": "https://openu.kz/ru/courses/vvedenie-v-kompbyuternye-nauki-na-yazyke-java",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "ru"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "openu-business-planning",
+      "title": {
+        "kk": "Бизнес-жоспарлау",
+        "ru": "Бизнес-планирование"
+      },
+      "description": {
+        "kk": "Алматы Менеджмент Университеті оқытушысы әзірлеген курс: бизнес-идея, бизнес-жоспардың құрылымы және оны дайындау әдістемесі.",
+        "ru": "Курс преподавателя Алматы Менеджмент Университета: бизнес-идея, структура бизнес-плана и методика его подготовки."
+      },
+      "organization": "Открытый университет Казахстана / Алматы Менеджмент Университет",
+      "category": "career",
+      "interests": [
+        "business"
+      ],
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "targetAudience": {
+        "kk": "Бизнес-жоспарлау мен кәсіпкерлікті үйренгісі келетіндер",
+        "ru": "Те, кто хочет изучить бизнес-планирование и предпринимательство"
+      },
+      "requirements": {
+        "kk": "Курс бетінде «Жобаларды басқару», «Бизнесті ұйымдастыру», маркетингтік коммуникациялар және маркетингтік зерттеулер пререквизит ретінде көрсетілген. Орыс тіліндегі курс.",
+        "ru": "На странице курса указаны пререквизиты: управление проектами, организация бизнеса, маркетинговые коммуникации и маркетинговые исследования. Курс на русском языке."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "OpenU курс бетінде тегін деп көрсетілген",
+        "ru": "На странице OpenU курс указан как бесплатный"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://openu.kz/ru/courses/biznes-planirovanie",
+      "registrationUrl": "https://openu.kz/ru/courses/biznes-planirovanie",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "ru"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "cisco-intro-cybersecurity",
+      "title": {
+        "kk": "Киберқауіпсіздікке кіріспе — Cisco",
+        "ru": "Введение в кибербезопасность — Cisco"
+      },
+      "description": {
+        "kk": "Cisco Networking Academy платформасындағы жаңадан бастаушыларға арналған өзіндік онлайн курс. Қауіпсіздік негіздері, цифрлық құпиялылық және желідегі қатерлер. Ұзақтығы — шамамен 6 сағат.",
+        "ru": "Самостоятельный онлайн-курс для начинающих на платформе Cisco Networking Academy. Основы безопасности, цифровая приватность и угрозы в сети. Продолжительность — около 6 часов."
+      },
+      "organization": "Cisco Networking Academy",
+      "category": "it",
+      "interests": [
+        "programming",
+        "science"
+      ],
+      "goals": [
+        "learn"
+      ],
+      "targetAudience": {
+        "kk": "Киберқауіпсіздікке қызығатын жаңадан бастаушылар",
+        "ru": "Начинающие, интересующиеся кибербезопасностью"
+      },
+      "requirements": {
+        "kk": "Ағылшын тілінде. Курс бетінде алдын ала тәжірибе талабы көрсетілмеген; тіркелу қажет болуы мүмкін.",
+        "ru": "На английском языке. На странице курса не указаны предварительные требования; может понадобиться регистрация."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "Cisco сайтында тегін деп көрсетілген",
+        "ru": "На сайте Cisco указано, что курс бесплатный"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+      "registrationUrl": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "cisco-python-essentials-1",
+      "title": {
+        "kk": "Python Essentials 1 — Cisco",
+        "ru": "Python Essentials 1 — Cisco"
+      },
+      "description": {
+        "kk": "Python тіліндегі айнымалыларды, деректерді, шарттарды, циклдер мен функцияларды үйренетін өзіндік курс. Cisco каталогы 4 модуль және шамамен 30 сағат деп көрсетеді.",
+        "ru": "Самостоятельный курс по Python: переменные, типы данных, условия, циклы и функции. Каталог Cisco указывает четыре модуля и около 30 часов обучения."
+      },
+      "organization": "Cisco Networking Academy / OpenEDG Python Institute",
+      "category": "it",
+      "interests": [
+        "programming"
+      ],
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "targetAudience": {
+        "kk": "Жалпы аудитория, соның ішінде бағдарламалауды бастаушылар",
+        "ru": "Широкая аудитория, в том числе начинающие программисты"
+      },
+      "requirements": {
+        "kk": "Алдын ала білім қажет емес. Өзіндік оқу не оқытушы жетекшілігімен оқу; ағылшын тіліндегі интерфейс пен материалдар.",
+        "ru": "Предварительные знания не требуются. Можно заниматься самостоятельно или с преподавателем; интерфейс и материалы на английском."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "Cisco курс каталогында тегін",
+        "ru": "В каталоге Cisco курс указан как бесплатный"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://www.netacad.com/courses/python-essentials-1",
+      "registrationUrl": "https://www.netacad.com/courses/python-essentials-1",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "freecodecamp-responsive-web-design",
+      "title": {
+        "kk": "Responsive Web Design сертификат бағдарламасы",
+        "ru": "Сертификация Responsive Web Design"
+      },
+      "description": {
+        "kk": "freeCodeCamp бағдарламасы HTML, CSS, қолжетімділік және бейімделетін веб-дизайнды жобалар мен интерактивті тапсырмалар арқылы үйретеді. Сертификат үшін бес жобаны аяқтап, емтихан тапсыру керек.",
+        "ru": "Программа freeCodeCamp учит HTML, CSS, доступности и адаптивному веб-дизайну через проекты и интерактивные задания. Для сертификата нужно выполнить пять проектов и сдать экзамен."
+      },
+      "organization": "freeCodeCamp",
+      "category": "it",
+      "interests": [
+        "programming",
+        "design"
+      ],
+      "goals": [
+        "learn",
+        "project",
+        "certificate"
+      ],
+      "targetAudience": {
+        "kk": "Веб-дизайн мен фронтенд әзірлеуді үйренгісі келетіндер",
+        "ru": "Те, кто хочет изучить веб-дизайн и фронтенд-разработку"
+      },
+      "requirements": {
+        "kk": "Ағылшын тіліндегі материалдар. Оқу тегін; сертификатқа дейін жобалар мен емтиханды аяқтау қажет.",
+        "ru": "Материалы на английском языке. Обучение бесплатное; для получения сертификата нужно завершить проекты и экзамен."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "freeCodeCamp оқу бағдарламасы тегін",
+        "ru": "Учебная программа freeCodeCamp бесплатная"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://www.freecodecamp.org/learn/responsive-web-design-v9/",
+      "registrationUrl": "https://www.freecodecamp.org/learn/responsive-web-design-v9/",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "microsoft-python-fundamentals",
+      "title": {
+        "kk": "Python негіздері — Microsoft Learn",
+        "ru": "Основы Python — Microsoft Learn"
+      },
+      "description": {
+        "kk": "4 модульден тұратын өздік оқу жолы: Python бағдарламасындағы алғашқы код, деректер және Visual Studio Code ортасын баптау. Көрсетілген ұзақтығы — 3 сағат 12 минут.",
+        "ru": "Самостоятельный учебный путь из четырёх модулей: первые программы на Python, работа с данными и настройка Visual Studio Code. Указанная длительность — 3 часа 12 минут."
+      },
+      "organization": "Microsoft Learn",
+      "category": "it",
+      "interests": [
+        "programming"
+      ],
+      "goals": [
+        "learn",
+        "project"
+      ],
+      "targetAudience": {
+        "kk": "Бағдарламалауды жаңадан бастаушылар",
+        "ru": "Начинающие в программировании"
+      },
+      "requirements": {
+        "kk": "Курс бетінде арнайы алғышарттар көрсетілмеген; материал ағылшын тілінде.",
+        "ru": "На странице курса не указаны специальные предварительные требования; материалы на английском языке."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "Microsoft Learn оқу материалдары тегін",
+        "ru": "Учебные материалы Microsoft Learn бесплатные"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://learn.microsoft.com/training/paths/get-started-with-python-fundamentals/",
+      "registrationUrl": "https://learn.microsoft.com/training/paths/get-started-with-python-fundamentals/",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "kaggle-python",
+      "title": {
+        "kk": "Python — Kaggle Learn",
+        "ru": "Python — Kaggle Learn"
+      },
+      "description": {
+        "kk": "Python бағдарламалау негіздеріне арналған қысқа практикалық курс. Негізгі тақырыптары: синтаксис, функциялар, логика, тізімдер, циклдер және сөздіктер. Көрсетілген ұзақтығы — шамамен 5 сағат.",
+        "ru": "Короткий практический курс по основам Python: синтаксис, функции, логика, списки, циклы и словари. Указанная длительность — около 5 часов."
+      },
+      "organization": "Kaggle",
+      "category": "it",
+      "interests": [
+        "programming",
+        "science"
+      ],
+      "goals": [
+        "learn",
+        "project"
+      ],
+      "targetAudience": {
+        "kk": "Python тілін деректер ғылымында қолдануды бастаушылар",
+        "ru": "Начинающие, которые хотят применять Python в анализе данных"
+      },
+      "requirements": {
+        "kk": "Ағылшын тіліндегі сабақтар мен жаттығулар; курс үшін Kaggle аккаунты қажет болуы мүмкін.",
+        "ru": "Уроки и упражнения на английском; для курса может понадобиться аккаунт Kaggle."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "Kaggle Learn курстары тегін",
+        "ru": "Курсы Kaggle Learn бесплатные"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://www.kaggle.com/learn/python/",
+      "registrationUrl": "https://www.kaggle.com/learn/python/",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "kaggle-intro-machine-learning",
+      "title": {
+        "kk": "Машиналық оқытуға кіріспе — Kaggle",
+        "ru": "Введение в машинное обучение — Kaggle"
+      },
+      "description": {
+        "kk": "Алғашқы машиналық оқыту модельдерін құруға арналған практикалық курс. Негізгі тақырыптары: модельдер, деректерді зерттеу, болжау және нәтижені бағалау. Көрсетілген ұзақтығы — шамамен 3 сағат.",
+        "ru": "Практический курс по созданию первых моделей машинного обучения. В программе — модели, исследование данных, прогнозирование и оценка результатов. Указанная длительность — около 3 часов."
+      },
+      "organization": "Kaggle",
+      "category": "it",
+      "interests": [
+        "ai",
+        "programming",
+        "science"
+      ],
+      "goals": [
+        "learn",
+        "project"
+      ],
+      "targetAudience": {
+        "kk": "Python тілін білетін машиналық оқытуға қызығушылар",
+        "ru": "Те, кто интересуется машинным обучением и знаком с Python"
+      },
+      "requirements": {
+        "kk": "Python негіздерін білетін болсаң оқу жеңілірек. Ағылшын тіліндегі материалдар; Kaggle аккаунты қажет болуы мүмкін.",
+        "ru": "Для курса полезно знать основы Python. Материалы на английском; может понадобиться аккаунт Kaggle."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "Kaggle Learn курстары тегін",
+        "ru": "Курсы Kaggle Learn бесплатные"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://www.kaggle.com/learn/intro-to-machine-learning/exercises",
+      "registrationUrl": "https://www.kaggle.com/learn/intro-to-machine-learning/exercises",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "openlearn-cybersecurity",
+      "title": {
+        "kk": "Киберқауіпсіздікке кіріспе — OpenLearn",
+        "ru": "Введение в кибербезопасность — OpenLearn"
+      },
+      "description": {
+        "kk": "Open University-дің 8 апталық тегін курсы. Онлайн қауіптер, зиянды бағдарламалар, желі қауіпсіздігі және жеке деректерді қорғау туралы. Ұзақтығы — шамамен 24 сағат; оқу қарқынын өзің таңдайсың.",
+        "ru": "Бесплатный курс Open University примерно на 8 недель: онлайн-угрозы, вредоносные программы, безопасность сети и защита личных данных. Указанная длительность — около 24 часов; темп обучения выбираешь сам."
+      },
+      "organization": "The Open University — OpenLearn",
+      "category": "education",
+      "interests": [
+        "programming",
+        "science"
+      ],
+      "goals": [
+        "learn"
+      ],
+      "targetAudience": {
+        "kk": "Цифрлық қауіпсіздік негіздерін үйренгісі келетіндер",
+        "ru": "Те, кто хочет изучить основы цифровой безопасности"
+      },
+      "requirements": {
+        "kk": "Бастапқы деңгей; ағылшын тіліндегі материалдар. Курсты мазмұнын аккаунтсыз ашып көруге болады; оқу барысын және жетістік белгісін сақтау үшін тегін аккаунт керек.",
+        "ru": "Начальный уровень; материалы на английском. Начать просмотр можно без регистрации, но для отслеживания прогресса и значка нужен бесплатный аккаунт."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "OpenLearn курсында тегін деп көрсетілген",
+        "ru": "На OpenLearn курс указан как бесплатный"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online/",
+      "registrationUrl": "https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online/",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "openlearn-succeed-workplace",
+      "title": {
+        "kk": "Жұмыс орнында табысқа жету — OpenLearn",
+        "ru": "Успех на рабочем месте — OpenLearn"
+      },
+      "description": {
+        "kk": "Open University-дің мансапты жоспарлау, түйіндеме, жұмыс өтінімі және сұхбатқа дайындық туралы тегін курсы. Шамамен 8 апта, аптасына 3 сағат; өз қарқыныңмен оқуға болады.",
+        "ru": "Бесплатный курс Open University о планировании карьеры, резюме, откликах и подготовке к собеседованию. Около 8 недель по 3 часа в неделю, учиться можно в собственном темпе."
+      },
+      "organization": "The Open University — OpenLearn",
+      "category": "career",
+      "interests": [
+        "career",
+        "business"
+      ],
+      "goals": [
+        "learn",
+        "career_trial"
+      ],
+      "targetAudience": {
+        "kk": "Жұмыс іздеп жүрген немесе кәсіби бағытын өзгерткісі келетіндер",
+        "ru": "Те, кто ищет работу или хочет изменить профессиональное направление"
+      },
+      "requirements": {
+        "kk": "Бастапқы деңгей; ағылшын тіліндегі материалдар. Курсты бастау үшін тегін аккаунт қажет болуы мүмкін.",
+        "ru": "Начальный уровень; материалы на английском. Для начала курса может потребоваться бесплатный аккаунт."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "OpenLearn курсында тегін деп көрсетілген",
+        "ru": "На OpenLearn курс указан как бесплатный"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://www.open.edu/openlearn/education-development/succeed-the-workplace/content-section-overview",
+      "registrationUrl": "https://www.open.edu/openlearn/education-development/succeed-the-workplace/content-section-overview",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "khan-financial-literacy",
+      "title": {
+        "kk": "Қаржылық сауаттылық — Khan Academy",
+        "ru": "Финансовая грамотность — Khan Academy"
+      },
+      "description": {
+        "kk": "Күнделікті қаржыға арналған 16 бөлімді тегін оқу курсы: бюджет, жинақ, несие, қарыз, сақтандыру, инвестиция, жұмыс және салықтар.",
+        "ru": "Бесплатный учебный курс из 16 разделов о личных финансах: бюджет, сбережения, кредиты, долги, страхование, инвестиции, работа и налоги."
+      },
+      "organization": "Khan Academy",
+      "category": "education",
+      "interests": [
+        "business",
+        "mathematics"
+      ],
+      "goals": [
+        "learn"
+      ],
+      "targetAudience": {
+        "kk": "Жеке қаржыны басқаруды үйренгісі келетіндер",
+        "ru": "Те, кто хочет научиться управлять личными финансами"
+      },
+      "requirements": {
+        "kk": "Ағылшын тіліндегі оқу материалы. Оқу тегін; прогресті сақтау үшін аккаунт қажет болуы мүмкін.",
+        "ru": "Материалы на английском языке. Обучение бесплатное; для сохранения прогресса может понадобиться аккаунт."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "Khan Academy білім ресурстары тегін",
+        "ru": "Учебные материалы Khan Academy бесплатные"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://www.khanacademy.org/college-careers-more/financial-literacy",
+      "registrationUrl": "https://www.khanacademy.org/college-careers-more/financial-literacy",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": [
+        "beginner"
+      ],
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
+    },
+    {
+      "id": "ibm-skillsbuild-ai-career",
+      "title": {
+        "kk": "AI және мансап дағдылары — IBM SkillsBuild",
+        "ru": "Навыки ИИ и карьеры — IBM SkillsBuild"
+      },
+      "description": {
+        "kk": "IBM SkillsBuild оқу каталогындағы жасанды интеллект, цифрлық дағдылар және жұмысқа қажет дағдылар бойынша курстар мен оқу жоспарлары. Тіркелу және курс мазмұны платформада көрсетіледі.",
+        "ru": "Курсы и учебные планы IBM SkillsBuild по искусственному интеллекту, цифровым и карьерным навыкам. Регистрация и актуальный состав обучения доступны в каталоге платформы."
+      },
+      "organization": "IBM SkillsBuild",
+      "category": "it",
+      "interests": [
+        "ai",
+        "programming",
+        "career"
+      ],
+      "goals": [
+        "learn",
+        "career_trial",
+        "certificate"
+      ],
+      "targetAudience": {
+        "kk": "Оқушылар мен жаңа дағдыларды меңгергісі келетіндер",
+        "ru": "Школьники и те, кто хочет освоить новые навыки"
+      },
+      "requirements": {
+        "kk": "Кейбір оқу курстары мен цифрлық куәліктер үшін аккаунт қажет. Тіл, аудитория және ұзақтық нақты курсқа байланысты; тіркелмес бұрын тексер.",
+        "ru": "Для некоторых курсов и цифровых удостоверений нужна учётная запись. Язык, аудитория и длительность зависят от выбранного курса — проверь их перед записью."
+      },
+      "city": "Kazakhstan",
+      "format": "online",
+      "cost": "free",
+      "costDetails": {
+        "kk": "SkillsBuild бағдарламасы тегін; нақты курсты қара",
+        "ru": "Программа SkillsBuild бесплатная; проверь условия конкретного курса"
+      },
+      "deadline": null,
+      "startDate": null,
+      "contactUrl": null,
+      "sourceUrl": "https://skillsbuild.org/learning-catalog",
+      "registrationUrl": "https://skillsbuild.org/learning-catalog",
+      "lastVerifiedAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "applicationStatus": "accepting",
+      "languages": [
+        "en"
+      ],
+      "isTestData": false,
+      "durationDays": null,
+      "experienceLevels": null,
+      "priceAmountKzt": null,
+      "availabilityRegions": [
+        "KZ"
+      ],
+      "participationLocations": [],
+      "ageRange": null,
+      "country": "Kazakhstan",
+      "region": "Nationwide"
     }
   ]
 }
